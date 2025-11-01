@@ -1,0 +1,12 @@
+# Data files (user-specific)
+indexes.csv
+indexes.json
+fix.sql
+
+# Deno
+.deno/
+
+# IDE
+.vscode/
+.idea/
+
